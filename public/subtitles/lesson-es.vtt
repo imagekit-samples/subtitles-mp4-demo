@@ -1,0 +1,686 @@
+WEBVTT
+NOTE Spanish subtitles for the ImageKit product overview.
+NOTE Traducción de demostración (no revisada por un traductor profesional):
+NOTE se ha priorizado la fidelidad al inglés cue-a-cue para que las líneas
+NOTE coincidan visualmente al alternar entre "English" y "Spanish" en el
+NOTE menú de subtítulos del reproductor.
+
+1
+00:00:00.000 --> 00:00:05.000
+Hola, soy Rahul. Soy uno de los cofundadores de ImageKit,
+y en los próximos minutos
+
+2
+00:00:05.000 --> 00:00:10.000
+te daré una visión general de cómo puedes usar ImageKit para procesar,
+entregar, administrar y colaborar
+
+3
+00:00:10.000 --> 00:00:14.000
+sobre recursos multimedia a escala. ImageKit es una
+solución integral de entrega y gestión de medios.
+
+4
+00:00:14.000 --> 00:00:20.000
+Ofrece dos productos. El primero es el
+procesamiento de medios en tiempo real - cuenta con más de
+
+5
+00:00:20.000 --> 00:00:27.000
+50 capacidades de optimización, transformación y streaming
+en tiempo real mediante una API
+
+6
+00:00:27.000 --> 00:00:33.000
+de procesamiento basada en URL muy sencilla. El segundo es una plataforma
+completa de gestión de activos digitales para administrar,
+
+7
+00:00:33.000 --> 00:00:38.000
+buscar y colaborar sobre imágenes, videos y todo tipo
+de activos digitales con partes interesadas internas y
+
+8
+00:00:38.000 --> 00:00:43.000
+externas. Empecemos primero con el producto de procesamiento
+de medios. Si tienes
+
+9
+00:00:43.000 --> 00:00:48.000
+muchas imágenes y videos en tu sitio web o aplicación,
+querrás convertirlos al formato correcto,
+
+10
+00:00:48.000 --> 00:00:53.000
+comprimirlos, redimensionarlos para diferentes
+diseños o transmitir videos que se adapten a los
+
+11
+00:00:53.000 --> 00:00:58.000
+dispositivos y redes de tus usuarios. Si ese es el caso, entonces
+el procesamiento de medios de ImageKit es la única herramienta
+
+12
+00:00:58.000 --> 00:01:03.000
+que necesitarás. Una vez que te registres en ImageKit,
+el panel se verá algo así. Lo mejor
+
+13
+00:01:03.000 --> 00:01:09.000
+del procesamiento de medios es la flexibilidad con la que
+puedes usarlo con tus imágenes y videos.
+
+14
+00:01:09.000 --> 00:01:14.000
+Ofrecemos el producto integrado de gestión de activos digitales
+- la Biblioteca de Medios - que ves en mi
+
+15
+00:01:14.000 --> 00:01:20.000
+pantalla ahora mismo. Cubriré esta Biblioteca de Medios
+con mucho más detalle hacia el final de este video,
+
+16
+00:01:20.000 --> 00:01:25.000
+pero como puedes ver aquí en la pantalla, puedes subir
+tus imágenes, videos y otros archivos a la Biblioteca de Medios.
+
+17
+00:01:25.000 --> 00:01:30.000
+Puedo obtener la URL de un archivo, cargarlo en el navegador
+como esto, o puedo
+
+18
+00:01:30.000 --> 00:01:36.000
+usarlo en mi sitio web o aplicación. La otra forma es que,
+si ya tienes tus archivos almacenados en un almacenamiento
+
+19
+00:01:36.000 --> 00:01:44.000
+en la nube como AWS S3, Google Cloud Storage o incluso
+un servidor, puedes usar ImageKit con ellos
+
+20
+00:01:44.000 --> 00:01:50.000
+sin mover los archivos a nuestra Biblioteca de Medios. Por
+ejemplo, tengo un bucket de S3 privado con algunos archivos.
+
+21
+00:01:50.000 --> 00:01:57.000
+Ya lo he conectado usando claves de solo lectura a ImageKit
+en la sección de Almacenamiento Externo, y puedo
+
+22
+00:01:57.000 --> 00:02:04.000
+hacerlo accesible a través de ImageKit conectándolo
+a un URL endpoint así. No empezamos a copiar
+
+23
+00:02:04.000 --> 00:02:09.000
+tus archivos - cuando solicitas un archivo usando ImageKit,
+lo obtendremos del almacenamiento conectado en ese
+
+24
+00:02:09.000 --> 00:02:15.000
+momento, haremos todas las optimizaciones y el procesamiento
+en tiempo real, y devolveremos el archivo. Puedes ver
+
+25
+00:02:15.000 --> 00:02:20.000
+que el archivo en mi bucket S3 ahora es accesible
+mediante ImageKit. Con nuestros recursos ya accesibles,
+
+26
+00:02:20.000 --> 00:02:26.000
+examinemos cómo ImageKit puede optimizar y
+transformar o transmitir videos e imágenes en tiempo real.
+
+27
+00:02:26.000 --> 00:02:32.000
+Usaré el archivo almacenado en la Biblioteca de Medios,
+pero los resultados serán los mismos para cualquier archivo
+
+28
+00:02:32.000 --> 00:02:40.000
+almacenado en un almacenamiento externo. Este archivo en nuestra
+Biblioteca de Medios es un JPEG de 934 KB. Lo estoy accediendo
+
+29
+00:02:40.000 --> 00:02:47.000
+en Chrome, que admite formatos modernos como AVIF y WebP,
+y cuando lo cargo ImageKit
+
+30
+00:02:47.000 --> 00:02:54.000
+lo convierte automáticamente a formato AVIF y el
+archivo queda en 664 KB. Esa es una reducción de casi 33%
+
+31
+00:02:54.000 --> 00:03:00.000
+en el tamaño con la misma resolución, sin añadir
+ningún parámetro. De igual forma, si abriera este
+
+32
+00:03:00.000 --> 00:03:06.000
+archivo en Safari, que no admite AVIF pero sí
+admite WebP, ImageKit entregará la imagen en
+
+33
+00:03:06.000 --> 00:03:12.000
+formato WebP en ese navegador. Analizamos múltiples
+factores internamente para hacer esta optimización
+
+34
+00:03:12.000 --> 00:03:19.000
+y compresión de formato automáticamente. Esto se hace
+usando dos ajustes: la optimización automática de formato
+
+35
+00:03:19.000 --> 00:03:25.000
+para imágenes, así como la compresión automática de
+imágenes. Establecemos el nivel de compresión por defecto,
+
+36
+00:03:25.000 --> 00:03:30.000
+pero definitivamente se puede subir o bajar
+según los requisitos de tu negocio desde el
+
+37
+00:03:30.000 --> 00:03:36.000
+panel, o como cubriremos más adelante en este video,
+también desde la URL. La misma optimización funciona
+
+38
+00:03:36.000 --> 00:03:41.000
+para los videos. Tenemos dos ajustes separados
+para la optimización y compresión de video en el
+
+39
+00:03:41.000 --> 00:03:49.000
+panel, y si miro este video en mi Biblioteca de Medios,
+es un MP4 de 4.2 MB. Si
+
+40
+00:03:49.000 --> 00:03:55.000
+lo accedo usando ImageKit en Chrome, como Chrome
+admite WebM, ImageKit convierte automáticamente el
+
+41
+00:03:55.000 --> 00:04:02.000
+video a formato WebM de 1.2 MB. Así que cuando usas
+ImageKit puedes estar seguro de que tus
+
+42
+00:04:02.000 --> 00:04:08.000
+imágenes y videos estarán en el formato correcto
+al tamaño más pequeño posible manteniendo la
+
+43
+00:04:08.000 --> 00:04:13.000
+calidad visual. Además de estas optimizaciones,
+ImageKit ofrece más de 50 transformaciones
+
+44
+00:04:13.000 --> 00:04:20.000
+en tiempo real para imágenes y videos que te
+ayudarán a adaptar una única imagen o video maestro
+
+45
+00:04:20.000 --> 00:04:26.000
+a diferentes tamaños, aplicar diferentes efectos, o incluso
+añadir texto o imágenes encima en tiempo real.
+
+46
+00:04:26.000 --> 00:04:34.000
+Por ejemplo, si quieres una imagen de 500 píxeles de ancho, puedo
+añadir el parámetro w-500 a la URL de la imagen e
+
+47
+00:04:34.000 --> 00:04:40.000
+ImageKit devolverá la imagen redimensionada en tiempo real.
+Podemos añadir otros parámetros a la URL - por ejemplo,
+
+48
+00:04:40.000 --> 00:04:46.000
+puedo crear una imagen cuadrada a partir de ella. Digamos que no
+quiero que ocurra ningún recorte, así que
+
+49
+00:04:46.000 --> 00:04:53.000
+añadiré un parámetro de recorte diferente. Usemos
+una imagen borrosa como fondo, la haremos en escala de grises,
+
+50
+00:04:53.000 --> 00:05:00.000
+y luego redondearemos la imagen. Todo esto se hace
+en tiempo real directamente desde la URL.
+
+51
+00:05:00.000 --> 00:05:06.000
+Subamos el nivel. Digamos que quiero
+añadir el nombre de la ciudad en esta imagen. ImageKit ofrece
+
+52
+00:05:06.000 --> 00:05:12.000
+una API de Capas (Layers API) que te permite añadir texto, imágenes,
+gradientes o bloques de color a una imagen base.
+
+53
+00:05:12.000 --> 00:05:18.000
+Puedes controlar su posición y, digamos, el tamaño
+de fuente, los colores, etc. Aquí en la URL puedes ver que
+
+54
+00:05:18.000 --> 00:05:23.000
+se añade un gradiente a la imagen y luego el
+texto se añade encima. Puedes
+
+55
+00:05:23.000 --> 00:05:28.000
+seguir cambiando el texto programáticamente según
+la ciudad para obtener imágenes que luego se pueden usar en
+
+56
+00:05:28.000 --> 00:05:35.000
+tu sitio web, aplicación, correos o notificaciones push.
+Las mismas transformaciones también funcionan para videos,
+
+57
+00:05:35.000 --> 00:05:41.000
+exactamente de la misma manera. No tienes que configurar
+una tubería separada ni preocuparte por el almacenamiento
+
+58
+00:05:41.000 --> 00:05:46.000
+de video. Puedes usar los mismos parámetros de URL -
+digamos, en este caso, para redimensionar un video a
+
+59
+00:05:46.000 --> 00:05:52.000
+uno vertical para Instagram Reels, añadir el logo de
+ImageKit en la esquina superior izquierda, y añadir un título al
+
+60
+00:05:52.000 --> 00:05:59.000
+video - y lo crearemos para ti en tiempo real,
+y nos encargaremos también de su almacenamiento y transmisión.
+
+61
+00:05:59.000 --> 00:06:04.000
+ImageKit también admite streaming de bitrate
+adaptativo HLS y DASH para videos, similar a
+
+62
+00:06:04.000 --> 00:06:10.000
+la experiencia de streaming que obtienes en
+YouTube - nuevamente, usando una API de streaming
+
+63
+00:06:10.000 --> 00:06:16.000
+de video en tiempo real muy sencilla, sin configuración
+extensa de tu parte. Todo lo que necesitas hacer es añadir el sufijo
+
+64
+00:06:16.000 --> 00:06:23.000
+para el tipo de manifiesto de streaming que quieres - en este
+caso M3U8 es para el manifiesto HLS - y luego especificar
+
+65
+00:06:23.000 --> 00:06:30.000
+las representaciones que quieres para tu stream de video.
+En este caso: 360p, 480p, 720p y 1080p.
+
+66
+00:06:30.000 --> 00:06:35.000
+Una vez que el archivo de manifiesto esté listo, puedes usar cualquier
+reproductor de video para construir una experiencia nativa de
+
+67
+00:06:35.000 --> 00:06:41.000
+streaming de video en tu sitio web o aplicación. Como
+puedes ver, el video aquí tiene todas las representaciones
+
+68
+00:06:41.000 --> 00:06:46.000
+que creamos bajo el menú de calidad de video, tal
+como lo verías en cualquier sitio de streaming como
+
+69
+00:06:46.000 --> 00:06:52.000
+YouTube. Nuestra documentación describe varias otras
+transformaciones, formas de combinarlas,
+
+70
+00:06:52.000 --> 00:06:57.000
+e incluso proteger tus archivos y URLs. Esto
+te ayudará a simplificar la entrega de imágenes
+
+71
+00:06:57.000 --> 00:07:02.000
+y videos perfectos en tu sitio web y aplicación, para que
+puedas enfocarte en construir el resto de tu producto.
+
+72
+00:07:02.000 --> 00:07:07.000
+Del procesamiento de medios, volvamos el foco a
+la plataforma integrada de gestión de activos digitales.
+
+73
+00:07:07.000 --> 00:07:13.000
+Supongamos que tu equipo trata con muchos activos -
+imágenes de productos, contenido de reseñas, banners de ventas,
+
+74
+00:07:13.000 --> 00:07:18.000
+redes sociales, Google Ads, etc. - y todos
+llegan de diferentes fuentes: por ejemplo,
+
+75
+00:07:18.000 --> 00:07:24.000
+tu propio equipo de diseño, quizás algunos fotógrafos,
+o algunas agencias externas. En ese caso, el DAM
+
+76
+00:07:24.000 --> 00:07:29.000
+te ofrece un lugar central para gestionar tus
+activos y colaborar con distintos interesados
+
+77
+00:07:29.000 --> 00:07:35.000
+sin descargarlos ni compartirlos por
+chats o correos, lo que puede ralentizar a todos.
+
+78
+00:07:35.000 --> 00:07:40.000
+Como ves en mi pantalla, puedes subir todo tipo
+de activos aquí en la Biblioteca de Medios - no solo
+
+79
+00:07:40.000 --> 00:07:46.000
+imágenes y videos - y puedes organizarlos
+en carpetas. Ya he añadido algunos usuarios
+
+80
+00:07:46.000 --> 00:07:50.000
+también a la Biblioteca de Medios. Estos podrían ser, por ejemplo,
+miembros de tu equipo, o algunos interesados
+
+81
+00:07:50.000 --> 00:07:57.000
+externos. Y como normalmente trabajamos en equipos
+en el trabajo, he organizado a estos usuarios en equipos
+
+82
+00:07:57.000 --> 00:08:03.000
+como el equipo de marketing, el equipo de diseño, etc.
+De la misma forma, puedes invitar a todos los colaboradores
+
+83
+00:08:03.000 --> 00:08:09.000
+a la plataforma DAM. En la Biblioteca de Medios, entonces
+podrás compartir archivos o carpetas individuales
+
+84
+00:08:09.000 --> 00:08:15.000
+con personas o con todo el equipo. Y además,
+puedes controlar el tipo de acceso que tienen
+
+85
+00:08:15.000 --> 00:08:20.000
+a estos activos. ¿Tienen acceso de solo lectura?
+¿Tienen acceso para contribuir a ese archivo o
+
+86
+00:08:20.000 --> 00:08:26.000
+carpeta? ¿O tienen acceso incluso para gestionar
+o eliminar ese activo? Esto es mucho mejor y más
+
+87
+00:08:26.000 --> 00:08:33.000
+seguro que enviar adjuntos por correo o Slack.
+Si quieres compartir activos con alguien que
+
+88
+00:08:33.000 --> 00:08:38.000
+no es un usuario del DAM, ImageKit ofrece enlaces
+públicos que pueden protegerse con contraseñas.
+
+89
+00:08:38.000 --> 00:08:44.000
+Pueden configurarse para expirar tras cierto tiempo, y
+pueden usarse, por ejemplo, para compartir activos con
+
+90
+00:08:44.000 --> 00:08:50.000
+agencias de marketing externas o firmas de PR sin
+invitarlos al DAM. Ahora bien, tras la subida y
+
+91
+00:08:50.000 --> 00:08:55.000
+compartición, aquí es donde las cosas se ponen aún
+mejores. ImageKit te permite crear tu propio
+
+92
+00:08:55.000 --> 00:09:01.000
+esquema de organización para los activos - no solo carpetas,
+sino que puedes usar campos de metadatos personalizados y etiquetas
+
+93
+00:09:01.000 --> 00:09:06.000
+para crear tu propio esquema organizativo. Los metadatos
+personalizados proporcionan una forma más estructurada de
+
+94
+00:09:06.000 --> 00:09:11.000
+hacerlo. Estos campos pueden crearse para adaptarse a cómo
+tu negocio o tus equipos quieren organizar
+
+95
+00:09:11.000 --> 00:09:17.000
+y buscar activos. Por ejemplo, en este caso,
+he añadido algunos campos de metadatos personalizados.
+
+96
+00:09:17.000 --> 00:09:24.000
+Puedo decir que la marca es Nike, el tipo de zapato es
+sneaker, y la serie es Air Jordan. También podemos
+
+97
+00:09:24.000 --> 00:09:30.000
+añadir etiquetas. Puedo hacerlo manualmente, o
+puedes usar las integraciones de IA incorporadas para ello. Y
+
+98
+00:09:30.000 --> 00:09:36.000
+aunque las etiquetas son no estructuradas, pueden
+usarse para añadir información - por ejemplo, en este caso,
+
+99
+00:09:36.000 --> 00:09:42.000
+he añadido información sobre cómo se podrían usar
+estos zapatos. Una vez hecho esto, resulta
+
+100
+00:09:42.000 --> 00:09:47.000
+realmente sencillo encontrar el activo correcto. Por supuesto,
+hay autocompletado - en cuanto empiezas a
+
+101
+00:09:47.000 --> 00:09:53.000
+escribir, empezaremos a darte las mejores
+coincidencias posibles en toda la Biblioteca de Medios. O puedes
+
+102
+00:09:53.000 --> 00:09:59.000
+usar la búsqueda más avanzada y combinar diferentes
+campos de metadatos, etiquetas y otros parámetros para
+
+103
+00:09:59.000 --> 00:10:07.000
+llegar al archivo exacto que quieres. Por ejemplo, aquí
+intento encontrar Nike sneakers o basketball, y
+
+104
+00:10:07.000 --> 00:10:13.000
+obtengo los resultados que quiero. La mejor parte de
+la búsqueda es la búsqueda basada en IA. Incluso sin ningún
+
+105
+00:10:13.000 --> 00:10:19.000
+metadato o etiqueta, ImageKit analiza el
+contenido visual real de las imágenes y te da los
+
+106
+00:10:19.000 --> 00:10:25.000
+resultados que coinciden con tu consulta. Podría escribir, por
+ejemplo, "zapato negro" y obtendré los resultados
+
+107
+00:10:25.000 --> 00:10:32.000
+correspondientes, aunque no los haya etiquetado y
+no les haya añadido metadatos estructurados. O incluso puedo
+
+108
+00:10:32.000 --> 00:10:37.000
+subir una imagen de un zapato como entrada, e
+ImageKit encontrará todas las imágenes que se parecen
+
+109
+00:10:37.000 --> 00:10:43.000
+a esta en nuestro DAM. Con el descubrimiento de activos
+siendo tan sencillo, tu equipo ahorrará
+
+110
+00:10:43.000 --> 00:10:48.000
+mucho tiempo y podrá reutilizar los activos que ha
+creado en el pasado. Ahora, digamos que tu equipo
+
+111
+00:10:48.000 --> 00:10:54.000
+encuentra un activo antiguo y quiere actualizarlo -
+puede subir una nueva versión aquí mismo para que
+
+112
+00:10:54.000 --> 00:10:59.000
+todos los que tengan acceso al activo original
+también puedan ver la nueva versión. Los colaboradores
+
+113
+00:10:59.000 --> 00:11:04.000
+pueden entonces dejar comentarios en partes específicas
+de la imagen, o en un segundo específico de
+
+114
+00:11:04.000 --> 00:11:11.000
+un video, y pueden ver cómo evoluciona el activo
+en un solo lugar central. Esto es muy útil, ya que
+
+115
+00:11:11.000 --> 00:11:16.000
+todas las versiones, comentarios y comentarios se registran
+en un solo lugar en lugar de estar dispersos en distintos
+
+116
+00:11:16.000 --> 00:11:23.000
+apps de mensajería o correos. No se pierde ningún comentario,
+todos están en la misma página, y la última versión
+
+117
+00:11:23.000 --> 00:11:29.000
+del activo se usa en toda la organización.
+ImageKit también ofrece una herramienta incorporada de eliminación
+
+118
+00:11:29.000 --> 00:11:35.000
+de fondo con IA y un editor de imágenes para que puedas
+hacer pequeñas ediciones rápidamente - eliminar fondos
+
+119
+00:11:35.000 --> 00:11:40.000
+de imágenes de producto sin tener realmente que volver
+a tu equipo de diseño para que lo hagan por ti.
+
+120
+00:11:40.000 --> 00:11:44.000
+Una vez que tus activos estén listos, puedes agruparlos bajo
+Colecciones de Medios. Son una forma muy singular
+
+121
+00:11:44.000 --> 00:11:50.000
+de combinar activos de diferentes carpetas - podrías tener,
+por ejemplo, algunas imágenes de producto
+
+122
+00:11:50.000 --> 00:11:56.000
+en una carpeta, algunos videos en otra
+carpeta, o digamos, presentaciones de ventas en otra carpeta.
+
+123
+00:11:56.000 --> 00:12:00.000
+Sin duplicar estos archivos, puedes crear
+un grupo virtual con ellos. Eso es
+
+124
+00:12:00.000 --> 00:12:04.000
+una colección, y luego esta colección puede
+compartirse con las personas que deban tener acceso
+
+125
+00:12:04.000 --> 00:12:10.000
+a estos activos. La mayoría de los DAMs se detienen
+en esta etapa - justo después de la parte de compartición
+
+126
+00:12:10.000 --> 00:12:14.000
+y colaboración. Pero ImageKit va un paso
+más allá: todas las funciones de procesamiento de medios
+
+127
+00:12:14.000 --> 00:12:20.000
+que discutimos antes - la optimización automática
+de imágenes, la optimización de videos, las transformaciones, etc. -
+
+128
+00:12:20.000 --> 00:12:26.000
+también están integradas en el DAM. Así que
+todo lo que subes al DAM tiene una URL lista para
+
+129
+00:12:26.000 --> 00:12:33.000
+publicar con todas las funciones ya incorporadas,
+para que tu equipo técnico pueda usar directamente
+
+130
+00:12:33.000 --> 00:12:40.000
+estas URLs - no solo desde la interfaz, sino que también tienen
+acceso a estas URLs vía APIs para incrustarlas
+
+131
+00:12:40.000 --> 00:12:45.000
+en sus sitios web y aplicaciones sin tener que
+alojarlas en ningún sitio ni montar una
+
+132
+00:12:45.000 --> 00:12:50.000
+infraestructura propia. Puedes entregar
+una experiencia visual impresionante desde estas imágenes
+
+133
+00:12:50.000 --> 00:12:55.000
+que ya están en tu DAM. ImageKit hace
+muy fácil que los equipos de tecnología y marketing trabajen
+
+134
+00:12:55.000 --> 00:13:00.000
+juntos. Esto ha sido una visión general rápida de
+la plataforma de entrega y gestión de medios de ImageKit.
+
+135
+00:13:00.000 --> 00:13:05.000
+Si tienes preguntas o quieres discutir tus
+requisitos en detalle, por favor rellena el
+
+136
+00:13:05.000 --> 00:13:13.000
+formulario de contacto en nuestra web o contacta con
+nuestro equipo de soporte, y con gusto te ayudaremos.
